@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏体育｜站点介绍与可信说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #faf7f2;
+            font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+            color: #2c2c2c;
+            padding: 2rem 1.2rem;
+        }
+
+        .page {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 28px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.03), 0 2px 6px rgba(0,0,0,0.02);
+            padding: 2.8rem 2.2rem;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 0.8rem; }
+            .page { padding: 1.8rem 1.2rem; }
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #1e2b2b;
+            margin-bottom: 0.25rem;
+            border-left: 6px solid #8fa398;
+            padding-left: 1.2rem;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #6c7a7a;
+            margin-top: 0.2rem;
+            margin-bottom: 2rem;
+            padding-left: 1.8rem;
+            font-weight: 350;
+        }
+
+        .hero-note {
+            background: #f3efe8;
+            border-radius: 24px;
+            padding: 1.8rem 2rem;
+            margin-bottom: 2.4rem;
+            border: 1px solid #e3ddd3;
+        }
+
+        .hero-note p {
+            font-size: 1.1rem;
+            color: #2e3a3a;
+        }
+
+        .hero-note strong {
+            color: #1e3a3a;
+            font-weight: 500;
+        }
+
+        .intro-text {
+            margin-bottom: 2.4rem;
+        }
+
+        .intro-text p {
+            margin-bottom: 1.2rem;
+        }
+
+        .highlight-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 2.2rem 0 2.6rem;
+        }
+
+        .highlight-card {
+            flex: 1 1 200px;
+            background: #f9f6f0;
+            padding: 1.6rem 1.4rem;
+            border-radius: 20px;
+            transition: all 0.15s ease;
+            border: 1px solid #ece6db;
+        }
+
+        .highlight-card:hover {
+            background: #f2ece2;
+            border-color: #cfc6b6;
+        }
+
+        .highlight-card h3 {
+            font-size: 1.2rem;
+            font-weight: 450;
+            margin-bottom: 0.65rem;
+            color: #284242;
+        }
+
+        .highlight-card p {
+            font-size: 0.95rem;
+            color: #3f4f4f;
+        }
+
+        .quote-block {
+            background: #f1f1ec;
+            border-left: 8px solid #9aafa8;
+            padding: 1.6rem 2rem;
+            border-radius: 0 20px 20px 0;
+            margin: 2.2rem 0;
+            font-style: normal;
+        }
+
+        .quote-block p {
+            font-size: 1.02rem;
+            color: #2a3a3a;
+        }
+
+        .faq-mini {
+            margin-top: 2.8rem;
+            border-top: 2px solid #ebe3d9;
+            padding-top: 2.2rem;
+        }
+
+        .faq-item {
+            margin-bottom: 1.6rem;
+        }
+
+        .faq-item dt {
+            font-weight: 500;
+            color: #204040;
+            margin-bottom: 0.4rem;
+            font-size: 1.05rem;
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+        }
+
+        .faq-item dt::before {
+            content: "▹";
+            color: #7d9b90;
+            font-size: 1.2rem;
+        }
+
+        .faq-item dd {
+            color: #395252;
+            padding-left: 1.8rem;
+            font-size: 0.98rem;
+        }
+
+        .suggest-box {
+            background: #eaf0ea;
+            border-radius: 20px;
+            padding: 1.8rem 2rem;
+            margin: 2.4rem 0 1.8rem;
+        }
+
+        .suggest-box h4 {
+            font-weight: 450;
+            color: #1b3a3a;
+            margin-bottom: 0.8rem;
+            font-size: 1.15rem;
+        }
+
+        .suggest-box ul {
+            list-style: none;
+            padding-left: 0.4rem;
+        }
+
+        .suggest-box li {
+            margin-bottom: 0.6rem;
+            padding-left: 1.6rem;
+            position: relative;
+            color: #2e4848;
+        }
+
+        .suggest-box li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: #749184;
+        }
+
+        .link-sentence {
+            background: #f7f3eb;
+            padding: 1.4rem 2rem;
+            border-radius: 30px;
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+
+        .link-sentence p {
+            font-size: 1.05rem;
+            color: #2c4040;
+        }
+
+        a {
+            color: #336655;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 1px;
+            text-decoration-color: #b8cbc0;
+            transition: color 0.15s, text-decoration-color 0.2s;
+        }
+
+        a:hover {
+            color: #1b4f3f;
+            text-decoration-color: #1b4f3f;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.2rem;
+            border-top: 1px dashed #dad2c6;
+            font-size: 0.9rem;
+            color: #6f7f7a;
+            text-align: center;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="page">
+    <h1>爱游戏体育</h1>
+    <div class="subhead">站点介绍 · 可信说明 · 产品式概览</div>
+
+    <div class="hero-note">
+        <p><strong>关于爱游戏体育</strong> — 我们是一个以体育内容为核心的线上平台，致力于为用户提供清晰、有序的信息与互动体验。本站从场景化视角出发，聚合体育相关资讯、数据参考与社区交流功能，帮助不同兴趣程度的用户找到适合自己的内容节奏。</p>
+    </div>
+
+    <div class="intro-text">
+        <p>如果你对体育赛事、运动文化或日常健身保持关注，<strong>爱游戏体育</strong> 可以作为一个信息来源与交流的起点。平台侧重内容的中立呈现与结构清晰，不夸大任何单一功能，而是尝试用更安静的方式连接用户与体育世界。</p>
+        <p>无论是想了解赛程动态、阅读运动科普，还是浏览社区里围绕体育展开的讨论，这里都提供了一份简洁但不过分喧哗的界面。站点目前保持定期更新，内容由编辑团队与用户生成共同维护。</p>
+    </div>
+
+    <div class="highlight-grid">
+        <div class="highlight-card">
+            <h3>信息聚合</h3>
+            <p>赛程、战报、运动知识分类整理，减少信息过载，让浏览更聚焦。</p>
+        </div>
+        <div class="highlight-card">
+            <h3>社区氛围</h3>
+            <p>用户可在话题区内交流观点，平台倡导理性、尊重的讨论环境。</p>
+        </div>
+        <div class="highlight-card">
+            <h3>多端适应</h3>
+            <p>页面设计兼顾移动与桌面设备，阅读体验保持内在一致。</p>
+        </div>
+    </div>
+
+    <div class="quote-block">
+        <p>值得说明的是，<strong>爱游戏体育</strong> 并非金融投资或竞技博彩平台，而是一个面向体育爱好者、运动入门者及信息浏览者的内容社区。所有呈现的数据均来自公开信息或用户分享，平台不提供任何形式的竞技结果预测或资金交易服务。请用户根据自身判断合理使用站内内容。</p>
+    </div>
+
+    <div class="suggest-box">
+        <h4>使用建议与场景</h4>
+        <ul>
+            <li>日常浏览赛程与运动百科，建议从首页分类入口进入。</li>
+            <li>参与讨论前可浏览社区守则，以维护友善交流空间。</li>
+            <li>移动端用户可通过浏览器添加至主屏幕，获得类似应用的快捷体验。</li>
+            <li>如发现内容偏差或技术问题，欢迎通过站内反馈通道联系编辑组。</li>
+        </ul>
+    </div>
+
+    <div class="link-sentence">
+        <p>若你希望了解更多或直接访问站点，可前往 <a href="https://official-aigames.com">爱游戏体育</a>，那里提供了更全面的导航与最新内容。</p>
+    </div>
+
+    <div class="faq-mini">
+        <dl class="faq-item">
+            <dt>爱游戏体育是官方赛事平台吗？</dt>
+            <dd>不是。我们是一个独立的信息与社区站点，与任何官方体育组织、联盟或博彩机构无直接隶属关系。内容仅供参考，不构成专业建议。</dd>
+        </dl>
+        <dl class="faq-item">
+            <dt>站内信息是否经过核实？</dt>
+            <dd>编辑团队会对主要赛事数据与常识类内容进行基础校对，但部分用户生成内容及实时动态可能存在延迟或偏差，建议多方对照。</dd>
+        </dl>
+        <dl class="faq-item">
+            <dt>如何参与社区讨论？</dt>
+            <dd>目前注册功能开放稳定，完成基本验证后即可在话题区发帖或评论。具体操作可参考站内帮助页面。</dd>
+        </dl>
+    </div>
+
+    <div class="footer-note">
+        <p>爱游戏体育 · 温和可信的体育交流空间</p>
+        <p style="margin-top:0.3rem; font-size:0.85rem; color:#8f9f98;">当前页面为产品式介绍，内容基于站点公开信息整理</p>
+    </div>
+</div>
+
+</body>
+</html>
